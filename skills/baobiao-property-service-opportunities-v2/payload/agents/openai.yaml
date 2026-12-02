@@ -1,0 +1,4 @@
+interface:
+  display_name: "物业服务采购商机与客户分析"
+  short_description: "查找物业保洁安保采购商机，分析采购客户与历史供应商并给出跟进建议"
+  default_prompt: "使用 $baobiao-property-service-opportunities，我们提供物业和保洁服务，查湖北近30天的采购商机，先给项目列表。"
